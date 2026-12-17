@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [Xplo8E](https://github.com/Xplo8E) project's [Liter8](https://github.com/Xplo8E/Liter8). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 <div align="center">
 
 # Liter8
